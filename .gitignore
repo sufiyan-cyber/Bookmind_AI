@@ -1,0 +1,33 @@
+# Python & Environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+.env
+
+# Django
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+media/
+staticfiles/
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+.npm/
+
+# Vector Database (Local)
+chroma_db/
+.chroma/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
